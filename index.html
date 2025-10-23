@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PayrollCare - Login</title>
+
+    <meta name="description" content="PayrollCare - Employee Wellbeing & Payroll System" />
+    <meta name="author" content="Dualite Alpha" />
+
+    <meta property="og:title" content="PayrollCare - Employee Wellbeing & Payroll System" />
+    <meta property="og:description" content="A modern, stress-based payroll system focused on employee wellbeing." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://i.ibb.co/Vv3YJg7/payrollcare-preview.png" />
+    <meta property="og:image:alt" content="A preview of the PayrollCare application dashboard." />
+
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="PayrollCare - Employee Wellbeing & Payroll System" />
+    <meta name="twitter:description" content="A modern, stress-based payroll system focused on employee wellbeing." />
+    <meta name="twitter:image" content="https://i.ibb.co/Vv3YJg7/payrollcare-preview.png" />
+
+    <link rel="icon" type="image/png" sizes="16x16" href="https://i.ibb.co/HLfD5wgf/dualite-favicon.png" />
+    <link rel="canonical" href="https://alpha.dualite.dev" />
+
+    <link rel="stylesheet" href="style.css" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "PayrollCare",
+        "url": "https://alpha.dualite.dev",
+        "description": "PayrollCare - Employee Wellbeing & Payroll System",
+        "publisher": {
+          "@type": "Organization",
+          "name": "Dualite Alpha"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <div id="app" class="auth-container">
+      <header class="auth-header">
+        <h1>PayrollCare</h1>
+        <p>Employee Wellbeing & Payroll System</p>
+      </header>
+
+      <main class="auth-card">
+        <div class="tab-controls">
+          <button id="login-tab-btn" class="tab-btn active">Login</button>
+          <button id="register-tab-btn" class="tab-btn">Register</button>
+        </div>
+
+        <div id="login-form" class="form-container active">
+          <form>
+            <div class="form-group">
+              <label for="login-email">Email</label>
+              <input type="email" id="login-email" name="email" required />
+            </div>
+            <div class="form-group">
+              <label for="login-password">Password</label>
+              <input type="password" id="login-password" name="password" required />
+            </div>
+            <div class="form-group" id="hr-security-key-group" style="display: none;">
+              <label for="login-security-key">HR Security Key</label>
+              <input type="text" id="login-security-key" name="security-key" placeholder="Enter your HR-XXXXX key" />
+            </div>
+            <button type="submit" class="btn btn-primary">Login</button>
+          </form>
+        </div>
+
+        <div id="register-form" class="form-container">
+          <form>
+            <div class="form-group">
+              <label for="register-fullname">Full Name</label>
+              <input type="text" id="register-fullname" name="fullname" required />
+            </div>
+            <div class="form-group">
+              <label for="register-email">Email</label>
+              <input type="email" id="register-email" name="email" required />
+            </div>
+            <div class="form-group">
+              <label for="register-password">Password</label>
+              <input type="password" id="register-password" name="password" required />
+            </div>
+            <div class="form-group">
+              <label for="register-role">Role</label>
+              <select id="register-role" name="role" required>
+                <option value="" disabled selected>Select your role</option>
+                <option value="Employee">Employee</option>
+                <option value="HR">HR</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="register-position">Position</label>
+              <select id="register-position" name="position" required>
+                <option value="" disabled selected>Select your position</option>
+                <option value="Junior Developer">Junior Developer</option>
+                <option value="Senior Developer">Senior Developer</option>
+                <option value="HR Manager">HR Manager</option>
+                <option value="Marketing Lead">Marketing Lead</option>
+              </select>
+            </div>
+            <button type="submit" class="btn btn-primary">Create Account</button>
+          </form>
+        </div>
+      </main>
+    </div>
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>

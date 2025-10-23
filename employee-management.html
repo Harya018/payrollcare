@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Employee Management | PayrollCare</title>
+    <meta name="description" content="Manage all employees and view their status." />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="dashboard.css" />
+    <link rel="stylesheet" href="nav.css" />
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <div class="dashboard-layout">
+        <!-- Navigation will be injected by nav.js -->
+        <main class="main-content">
+            <header class="page-header">
+                 <div class="header-left">
+                     <button id="sidebar-toggle" class="sidebar-toggle-btn">
+                        <i data-lucide="menu"></i>
+                    </button>
+                    <h1>Employee Management</h1>
+                </div>
+                <p>A list of all employees in the system.</p>
+            </header>
+            <div class="card">
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Name</th>
+                                <th>Employee ID</th>
+                                <th>Position</th>
+                                <th>Email</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+                        <tbody id="employee-list-body">
+                            <!-- JS will populate this -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script type="module" src="/employee-management.js"></script>
+</body>
+</html>

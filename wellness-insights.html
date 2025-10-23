@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Wellness Insights | PayrollCare</title>
+    <meta name="description" content="View company-wide wellness and stress trends." />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="dashboard.css" />
+    <link rel="stylesheet" href="nav.css" />
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <div class="dashboard-layout">
+        <!-- Navigation will be injected by nav.js -->
+        <main class="main-content">
+            <header class="page-header">
+                 <div class="header-left">
+                     <button id="sidebar-toggle" class="sidebar-toggle-btn">
+                        <i data-lucide="menu"></i>
+                    </button>
+                    <h1>Wellness Insights</h1>
+                </div>
+                <p>Aggregate data on employee stress and well-being.</p>
+            </header>
+            <div class="card">
+                <div class="wellness-insights-grid">
+                    <div class="chart-container">
+                         <h3>Company Stress Trend</h3>
+                        <canvas id="stress-trend-chart"></canvas>
+                    </div>
+                    <div class="high-stress-list">
+                        <h3>High Stress Employees</h3>
+                        <ul id="high-stress-employee-list">
+                            <!-- JS will populate this -->
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script type="module" src="/wellness-insights.js"></script>
+</body>
+</html>

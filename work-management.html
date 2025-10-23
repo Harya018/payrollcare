@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Work Management | PayrollCare</title>
+    <meta name="description" content="Manage your tasks with a Kanban board." />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="dashboard.css" />
+    <link rel="stylesheet" href="nav.css" />
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <div class="dashboard-layout">
+        <!-- Navigation will be injected by nav.js -->
+        <main class="main-content">
+            <header class="page-header">
+                 <div class="header-left">
+                     <button id="sidebar-toggle" class="sidebar-toggle-btn">
+                        <i data-lucide="menu"></i>
+                    </button>
+                    <h1>Work Management</h1>
+                </div>
+                <p>Organize your projects and tasks on the board.</p>
+            </header>
+            
+            <div class="kanban-board">
+                <div class="kanban-column" id="todo-column">
+                    <div class="kanban-column-header">
+                        <h3 class="kanban-column-title">To Do</h3>
+                        <span class="task-count" id="todo-count">0</span>
+                    </div>
+                    <div class="task-list" id="todo-list">
+                        <!-- Tasks will be injected here -->
+                    </div>
+                </div>
+                <div class="kanban-column" id="inprogress-column">
+                    <div class="kanban-column-header">
+                        <h3 class="kanban-column-title">In Progress</h3>
+                        <span class="task-count" id="inprogress-count">0</span>
+                    </div>
+                    <div class="task-list" id="inprogress-list">
+                        <!-- Tasks will be injected here -->
+                    </div>
+                </div>
+                <div class="kanban-column" id="done-column">
+                    <div class="kanban-column-header">
+                        <h3 class="kanban-column-title">Done</h3>
+                        <span class="task-count" id="done-count">0</span>
+                    </div>
+                    <div class="task-list" id="done-list">
+                        <!-- Tasks will be injected here -->
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script type="module" src="/work-management.js"></script>
+</body>
+</html>

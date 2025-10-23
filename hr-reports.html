@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Company Reports | PayrollCare</title>
+    <meta name="description" content="A detailed overview report of company metrics." />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="dashboard.css" />
+    <link rel="stylesheet" href="nav.css" />
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <div class="dashboard-layout">
+        <!-- Navigation will be injected by nav.js -->
+        <main class="main-content">
+            <header class="page-header payroll-processing-header">
+                 <div class="header-left">
+                     <button id="sidebar-toggle" class="sidebar-toggle-btn">
+                        <i data-lucide="menu"></i>
+                    </button>
+                    <h1>Company Overview Report</h1>
+                </div>
+                <button id="print-report-btn" class="btn btn-secondary">
+                    <i data-lucide="printer"></i> Print Report
+                </button>
+            </header>
+            
+            <div class="report-grid">
+                <div class="card">
+                    <h3>Key Metrics</h3>
+                    <div class="stat-item"><span>Total Employees</span><strong id="metric-total-employees">0</strong></div>
+                    <div class="stat-item"><span>Avg. Company Stress</span><strong id="metric-avg-stress">0 / 10</strong></div>
+                    <div class="stat-item"><span>Total Overtime (Month)</span><strong id="metric-total-overtime">0 Hours</strong></div>
+                </div>
+
+                <div class="card">
+                    <h3>Monthly Payroll Summary</h3>
+                    <div class="stat-item"><span>Total Hours Logged</span><strong id="payroll-total-hours">0 hrs</strong></div>
+                    <div class="stat-item"><span>Total Calculated Payout</span><strong id="payroll-total-payout">$0.00</strong></div>
+                    <div class="stat-item"><span>Wellness Assessments</span><strong id="payroll-wellness-status">0/0 Submitted</strong></div>
+                </div>
+
+                <div class="card full-width-card">
+                    <h3>Employee Distribution by Position</h3>
+                    <div class="table-container" style="max-height: 300px;">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Position</th>
+                                    <th>Number of Employees</th>
+                                </tr>
+                            </thead>
+                            <tbody id="employee-distribution-body">
+                                <!-- JS will populate this -->
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script type="module" src="/hr-reports.js"></script>
+</body>
+</html>

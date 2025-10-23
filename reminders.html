@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Reminders | PayrollCare</title>
+    <meta name="description" content="Manage your personal and work reminders." />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="dashboard.css" />
+    <link rel="stylesheet" href="nav.css" />
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <div class="dashboard-layout">
+        <!-- Navigation will be injected by nav.js -->
+        <main class="main-content">
+            <header class="page-header">
+                 <div class="header-left">
+                     <button id="sidebar-toggle" class="sidebar-toggle-btn">
+                        <i data-lucide="menu"></i>
+                    </button>
+                    <h1>Reminders</h1>
+                </div>
+                <p>Stay on top of your important tasks.</p>
+            </header>
+            
+            <div class="reminders-layout">
+                <div class="card">
+                    <h3>Add New Reminder</h3>
+                    <form id="add-reminder-form" class="add-reminder-form">
+                        <input type="text" id="reminder-text" placeholder="e.g., Submit monthly report" required />
+                        <button type="submit" class="btn btn-primary">Add Reminder</button>
+                    </form>
+                </div>
+                <div class="card">
+                    <h3>Upcoming</h3>
+                    <div id="upcoming-reminders-list">
+                        <!-- Reminders will be injected here -->
+                    </div>
+                </div>
+                <div class="card full-width-card">
+                    <h3>Completed</h3>
+                    <div id="completed-reminders-list">
+                        <p>No completed reminders yet.</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script type="module" src="/reminders.js"></script>
+</body>
+</html>

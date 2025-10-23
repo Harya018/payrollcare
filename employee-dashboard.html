@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Employee Dashboard | PayrollCare</title>
+    <meta name="description" content="Your personal dashboard for time-tracking, payroll, and wellness." />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="dashboard.css" />
+    <link rel="stylesheet" href="nav.css" />
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <div class="dashboard-layout">
+        <!-- Navigation will be injected by nav.js -->
+        <main class="main-content">
+            <header class="page-header">
+                <div class="header-left">
+                    <button id="sidebar-toggle" class="sidebar-toggle-btn">
+                        <i data-lucide="menu"></i>
+                    </button>
+                    <h1 id="welcome-message">Welcome, ...</h1>
+                </div>
+                <p id="user-details">...</p>
+            </header>
+
+            <div class="dashboard-grid">
+                <section class="card summary-card">
+                    <div class="card-icon-bg" style="background-color: rgba(13, 202, 240, 0.1);">
+                        <i data-lucide="log-in" style="color: #0dcaf0;"></i>
+                    </div>
+                    <h3>Today's In-Time</h3>
+                    <p id="in-time-display" class="card-value">--:--</p>
+                </section>
+
+                <section class="card summary-card">
+                    <div class="card-icon-bg" style="background-color: rgba(253, 126, 20, 0.1);">
+                        <i data-lucide="log-out" style="color: #fd7e14;"></i>
+                    </div>
+                    <h3>Today's Out-Time</h3>
+                    <p id="out-time-display" class="card-value">--:--</p>
+                </section>
+
+                <section class="card quote-card">
+                    <div class="card-icon-bg" style="background-color: rgba(111, 66, 193, 0.1);">
+                        <i data-lucide="quote" style="color: #6f42c1;"></i>
+                    </div>
+                    <h3>Quote of the Day</h3>
+                    <p id="motivational-quote" class="quote-text">Loading...</p>
+                </section>
+
+                <section class="card quick-actions-card">
+                    <h2>Quick Actions</h2>
+                    <div class="actions-container">
+                        <button id="check-in-btn" class="btn btn-success action-btn">
+                            <i data-lucide="play-circle" class="icon"></i> Check-In
+                        </button>
+                        <button id="check-out-btn" class="btn btn-danger action-btn" disabled>
+                            <i data-lucide="stop-circle" class="icon"></i> Check-Out
+                        </button>
+                    </div>
+                </section>
+
+                <section class="card stats-card">
+                    <div class="card-header">
+                        <h2>Work & Payroll</h2>
+                        <div class="tab-controls-secondary">
+                            <button class="tab-btn-secondary active" data-tab-target="work-payroll-week">This Week</button>
+                            <button class="tab-btn-secondary" data-tab-target="work-payroll-month">This Month</button>
+                        </div>
+                    </div>
+                    <div id="work-payroll-week" class="tab-content-secondary active">
+                        <div class="stat-item">
+                            <span>Total Hours (Week):</span>
+                            <strong id="hours-week">0 / 40 hours</strong>
+                        </div>
+                        <div class="stat-item">
+                            <span>Calculated Pay (Week):</span>
+                            <strong id="pay-week">$0.00</strong>
+                        </div>
+                    </div>
+                    <div id="work-payroll-month" class="tab-content-secondary">
+                        <div class="stat-item">
+                            <span>Total Hours (Month):</span>
+                            <strong id="hours-month">0 / 160 hours</strong>
+                        </div>
+                        <div class="stat-item">
+                            <span>Calculated Pay (Month):</span>
+                            <strong id="pay-month">$0.00</strong>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+    <script type="module" src="/employee-dashboard.js"></script>
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HR Dashboard | PayrollCare</title>
+    <meta name="description" content="Administrative dashboard for employee management, wellness insights, and payroll processing." />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="dashboard.css" />
+    <link rel="stylesheet" href="nav.css" />
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <div class="dashboard-layout">
+        <!-- Navigation will be injected by nav.js -->
+        <main class="main-content">
+            <header class="page-header">
+                <div class="header-left">
+                     <button id="sidebar-toggle" class="sidebar-toggle-btn">
+                        <i data-lucide="menu"></i>
+                    </button>
+                    <h1>HR Administrative Dashboard</h1>
+                </div>
+                <p>A high-level overview of company metrics.</p>
+            </header>
+
+            <div class="dashboard-grid">
+                <section class="card summary-card">
+                    <div class="card-icon-bg" style="background-color: rgba(13, 110, 253, 0.1);">
+                        <i data-lucide="users" style="color: #0d6efd;"></i>
+                    </div>
+                    <h3>Total Employees</h3>
+                    <p id="total-employees" class="card-value">0</p>
+                </section>
+
+                <section class="card summary-card">
+                    <div class="card-icon-bg" style="background-color: rgba(255, 193, 7, 0.1);">
+                        <i data-lucide="activity" style="color: #ffc107;"></i>
+                    </div>
+                    <h3>Company-Wide Stress</h3>
+                    <p id="average-stress" class="card-value">0 / 10</p>
+                </section>
+
+                <section class="card summary-card">
+                    <div class="card-icon-bg" style="background-color: rgba(253, 126, 20, 0.1);">
+                        <i data-lucide="clock" style="color: #fd7e14;"></i>
+                    </div>
+                    <h3>Total Overtime (Month)</h3>
+                    <p id="total-overtime" class="card-value">0 Hours</p>
+                </section>
+
+                <section class="card summary-card">
+                    <div class="card-icon-bg" style="background-color: rgba(25, 135, 84, 0.1);">
+                        <i data-lucide="leaf" style="color: #198754;"></i>
+                    </div>
+                    <h3>Total Paper Saved</h3>
+                    <p class="card-value">1.2 kg</p>
+                </section>
+            </div>
+        </main>
+    </div>
+    <script type="module" src="/hr-dashboard.js"></script>
+</body>
+</html>
